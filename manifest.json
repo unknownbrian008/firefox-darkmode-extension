@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Simple Dark Mode",
+  "version": "1.0",
+  "description": "Forces dark mode on all web pages",
+  "icons": {
+    "48": "icons/icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["dark.css"],
+      "run_at": "document_start"
+    }
+  ],
+  "permissions": []
+}
